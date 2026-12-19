@@ -1,6 +1,6 @@
 # Media Server
 
-A self-hosted multithreaded http media streaming server written in C++.
+A multithreaded http media streaming server written in C++.
 
 - Streams text, image, audio, and video files from the specified directory over HTTP
 - Supports HTTP Range request for video/audio seeking
